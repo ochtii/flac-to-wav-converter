@@ -1,0 +1,16 @@
+# Ignore all files in input directory but keep the directory structure
+input/*
+!input/.gitkeep
+
+# Ignore all files in output directory but keep the directory structure  
+output/*
+!output/.gitkeep
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
